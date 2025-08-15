@@ -1,0 +1,417 @@
+{
+  "brand": {
+    "title": "KOTHAPALLI VARUN CHOWDARY",
+    "instagram": "varunchowdary_18",
+    "instagramUrl": "https://instagram.com/varunchowdary_18",
+    "tagline": "Fashion is a language. I speak fluently.",
+    "subtitle": "Royal Mr India 2024 | Mr KLU 3x Winner | Mr Andhra Pradesh 2024"
+  },
+  "hero": {
+    "primaryCTA": "Book a Collaboration",
+    "secondaryCTA": "View Achievements",
+    "imagePlaceholder": "Drop your image here"
+  },
+  "achievements": {
+    "metrics": [
+      {
+        "id": "brand-features",
+        "value": "250",
+        "label": "brand features",
+        "prefix": "+"
+      },
+      {
+        "id": "monthly-reach",
+        "value": "12",
+        "label": "monthly reach",
+        "prefix": "",
+        "suffix": "M"
+      },
+      {
+        "id": "award-winning",
+        "value": "3",
+        "label": "award-winning campaign",
+        "prefix": "",
+        "suffix": "x"
+      },
+      {
+        "id": "global-ranking",
+        "value": "100",
+        "label": "Top Global Fashion Creators",
+        "prefix": "Top "
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2024",
+        "title": "Vogue Italia Feature",
+        "description": "Cover story on sustainable luxury trends",
+        "category": "press"
+      },
+      {
+        "year": "2024",
+        "title": "Fashion Influencer of the Year",
+        "description": "British Fashion Council Award",
+        "category": "award"
+      },
+      {
+        "year": "2023",
+        "title": "Paris Fashion Week Keynote",
+        "description": "Speaking on digital transformation in fashion",
+        "category": "keynote"
+      },
+      {
+        "year": "2023",
+        "title": "Nike Global Campaign",
+        "description": "Sustainable sportswear collaboration",
+        "category": "campaign"
+      },
+      {
+        "year": "2022",
+        "title": "Harper's Bazaar Cover",
+        "description": "Street style meets haute couture",
+        "category": "press"
+      }
+    ],
+    "press": [
+      {
+        "quote": "The Fashion Maverick has redefined what it means to be a digital-first fashion influencer in the modern age.",
+        "source": "Vogue Business",
+        "date": "2024"
+      },
+      {
+        "quote": "Her ability to blend streetwear accessibility with editorial sophistication is unmatched in the industry.",
+        "source": "Business of Fashion",
+        "date": "2024"
+      },
+      {
+        "quote": "The Fashion Maverick represents the future of fashion influence—authentic, sustainable, and culturally relevant.",
+        "source": "WWD",
+        "date": "2023"
+      }
+    ]
+  },
+  "collaborations": {
+    "brands": [
+      "Nike", "Adidas", "Zara", "H&M", "Uniqlo", "COS", "Arket", "Massimo Dutti",
+      "Levi's", "Converse", "Vans", "The North Face", "Patagonia", "Everlane"
+    ],
+    "caseStudies": [
+      {
+        "slug": "nike-sustainable-sportswear",
+        "title": "Sustainable Sportswear Revolution",
+        "brand": "Nike",
+        "goals": "Launch eco-friendly activewear line with 40% recycled materials",
+        "heroStat": "2.3M engagement rate",
+        "outcomes": [
+          "Exceeded sales targets by 67% in first quarter",
+          "Generated 45M+ organic impressions across platforms",
+          "Increased brand sentiment by 34% among Gen Z audience"
+        ]
+      },
+      {
+        "slug": "zara-street-luxe-campaign",
+        "title": "Street Luxe Collection",
+        "brand": "Zara",
+        "goals": "Position new premium streetwear line to fashion-forward millennials",
+        "heroStat": "1.8M reach in 48 hours",
+        "outcomes": [
+          "Sold out collection within 72 hours of launch",
+          "Drove 28% increase in app downloads",
+          "Generated 12K+ user-generated content pieces"
+        ]
+      },
+      {
+        "slug": "cos-minimal-aesthetic",
+        "title": "Minimal Aesthetic Movement",
+        "brand": "COS",
+        "goals": "Establish brand as leader in sustainable minimalism",
+        "heroStat": "3.1M video views",
+        "outcomes": [
+          "Increased sustainable collection sales by 89%",
+          "Generated 67K+ saves on Pinterest",
+          "Drove 23% increase in store foot traffic"
+        ]
+      },
+      {
+        "slug": "levis-vintage-revival",
+        "title": "Vintage Denim Revival",
+        "brand": "Levi's",
+        "goals": "Reintroduce classic denim styles to younger audience",
+        "heroStat": "4.2M social reach",
+        "outcomes": [
+          "Increased vintage collection revenue by 156%",
+          "Generated 89K+ shares across platforms",
+          "Drove 45% increase in brand awareness among Gen Z"
+        ]
+      },
+      {
+        "slug": "everlane-transparency-campaign",
+        "title": "Radical Transparency",
+        "brand": "Everlane",
+        "goals": "Educate consumers on sustainable fashion practices",
+        "heroStat": "2.7M educational content views",
+        "outcomes": [
+          "Increased customer lifetime value by 34%",
+          "Generated 156K+ educational content saves",
+          "Drove 67% increase in sustainable product sales"
+        ]
+      },
+      {
+        "slug": "hm-conscious-collection",
+        "title": "Conscious Collection Launch",
+        "brand": "H&M",
+        "goals": "Launch sustainable fashion line with circular economy focus",
+        "heroStat": "5.1M campaign reach",
+        "outcomes": [
+          "Exceeded sustainable collection sales by 78%",
+          "Generated 234K+ sustainability-focused engagements",
+          "Increased brand trust score by 45%"
+        ]
+      }
+    ]
+  },
+  "persona": {
+    "bio": "I'm a fashion storyteller who believes style is the most personal form of self-expression. With over a decade in the industry, I've learned that true fashion influence isn't about following trends—it's about setting them with authenticity and purpose. My journey began on the streets of London, where I discovered that the most compelling style narratives emerge from real people living real lives. Today, I bridge the gap between street style accessibility and editorial sophistication, creating campaigns that resonate with the modern consumer who values both aesthetics and ethics. I'm passionate about sustainable luxury, cultural relevance, and the democratization of high fashion.",
+    "signature": "— The Fashion Maverick",
+    "stylePillars": [
+      "Sustainable Luxe",
+      "Tailored Edge", 
+      "Color Story",
+      "Texture Play"
+    ],
+    "values": [
+      {
+        "title": "Authenticity",
+        "description": "Every collaboration reflects genuine passion and real experiences",
+        "icon": "heart"
+      },
+      {
+        "title": "Sustainability",
+        "description": "Championing eco-conscious fashion without compromising style",
+        "icon": "leaf"
+      },
+      {
+        "title": "Innovation",
+        "description": "Pushing boundaries in digital storytelling and brand collaboration",
+        "icon": "sparkles"
+      },
+      {
+        "title": "Community",
+        "description": "Building inclusive spaces where fashion meets culture",
+        "icon": "users"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fashion is the armor we choose to face the world. Make it count.",
+        "context": "From my TEDx talk on personal style"
+      },
+      {
+        "text": "The best trends are the ones that make people feel seen and understood.",
+        "context": "Interview with Vogue Business"
+      },
+      {
+        "text": "Sustainability isn't a trend—it's the future of fashion. Period.",
+        "context": "Sustainable Fashion Week keynote"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Working with The Fashion Maverick transformed our brand perception. Her authenticity and reach are unmatched.",
+        "author": "Sarah Chen",
+        "role": "Global Marketing Director",
+        "brand": "Nike"
+      },
+      {
+        "quote": "She doesn't just wear clothes—she tells stories through them. That's the difference between influence and impact.",
+        "author": "Marcus Rodriguez",
+        "role": "Creative Director",
+        "brand": "Zara"
+      },
+      {
+        "quote": "The Fashion Maverick understands that true style leadership comes from cultural relevance, not just aesthetics.",
+        "author": "Emma Thompson",
+        "role": "Fashion Editor",
+        "publication": "Vogue"
+      }
+    ]
+  },
+  "promotions": {
+    "packages": [
+      {
+        "name": "Starter",
+        "price": "£2,500",
+        "popular": false,
+        "deliverables": [
+          "3 Instagram posts",
+          "2 Instagram stories",
+          "1 TikTok video",
+          "Basic analytics report"
+        ],
+        "estimatedReach": "500K - 1M",
+        "turnaroundTime": "7-10 days",
+        "description": "Perfect for emerging brands looking to establish presence"
+      },
+      {
+        "name": "Spotlight",
+        "price": "£5,000",
+        "popular": true,
+        "deliverables": [
+          "6 Instagram posts",
+          "8 Instagram stories",
+          "3 TikTok videos",
+          "1 YouTube short",
+          "Comprehensive analytics",
+          "Content strategy consultation"
+        ],
+        "estimatedReach": "1M - 3M",
+        "turnaroundTime": "14-21 days",
+        "description": "Our most popular package for established brands"
+      },
+      {
+        "name": "Signature",
+        "price": "£10,000",
+        "popular": false,
+        "deliverables": [
+          "12 Instagram posts",
+          "15 Instagram stories",
+          "6 TikTok videos",
+          "2 YouTube shorts",
+          "1 IGTV episode",
+          "Press release support",
+          "Exclusive analytics dashboard",
+          "Monthly strategy calls"
+        ],
+        "estimatedReach": "3M - 8M",
+        "turnaroundTime": "30-45 days",
+        "description": "Comprehensive campaign for major brand launches"
+      }
+    ],
+    "promo": {
+      "active": true,
+      "message": "🎉 Limited Time: 20% off all packages for Q1 2025 bookings. Secure your spot before January 31st!",
+      "endDate": "2025-01-31"
+    },
+    "faqs": [
+      {
+        "question": "What's included in the analytics report?",
+        "answer": "Our analytics include engagement rates, reach metrics, audience demographics, click-through rates, and ROI calculations. We provide both raw data and actionable insights to optimize future campaigns."
+      },
+      {
+        "question": "How far in advance should I book?",
+        "answer": "We recommend booking at least 4-6 weeks in advance for optimal planning and content creation. For major campaigns, 8-12 weeks notice is ideal."
+      },
+      {
+        "question": "Do you work with international brands?",
+        "answer": "Absolutely! We've collaborated with brands from over 25 countries. Our global reach and cultural sensitivity make us ideal partners for international expansion."
+      },
+      {
+        "question": "What if I need to reschedule?",
+        "answer": "We understand that timelines can change. We offer flexible rescheduling with 14 days notice. For last-minute changes, we'll work to accommodate when possible."
+      },
+      {
+        "question": "Do you provide content for other platforms?",
+        "answer": "Yes! While Instagram is our primary platform, we also create content for TikTok, YouTube, Pinterest, and LinkedIn. We can tailor content strategy to your target platforms."
+      },
+      {
+        "question": "What makes your approach different?",
+        "answer": "We don't just post content—we tell stories. Our campaigns are built on cultural relevance, authenticity, and strategic positioning. We focus on building lasting brand relationships, not just one-off posts."
+      },
+      {
+        "question": "Can you help with product development?",
+        "answer": "Absolutely! We offer consultation on product design, collection planning, and market positioning. Our insights come from direct consumer feedback and trend analysis."
+      },
+      {
+        "question": "What's your cancellation policy?",
+        "answer": "We offer a 50% refund for cancellations made 30+ days in advance, 25% for 14-29 days, and no refund for cancellations within 14 days of the campaign start date."
+      }
+    ]
+  },
+  "contact": {
+    "formFields": [
+      {
+        "name": "name",
+        "label": "Full Name",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter your full name"
+      },
+      {
+        "name": "email",
+        "label": "Email Address",
+        "type": "email",
+        "required": true,
+        "placeholder": "your@email.com"
+      },
+      {
+        "name": "brand",
+        "label": "Brand/Company",
+        "type": "text",
+        "required": true,
+        "placeholder": "Your brand or company name"
+      },
+      {
+        "name": "budget",
+        "label": "Budget Range",
+        "type": "select",
+        "required": true,
+        "options": [
+          "₹25,000 - ₹50,000",
+          "₹50,000 - ₹100,000",
+          "₹100,000 - ₹250,000",
+          "₹250,000+"
+        ]
+      },
+      {
+        "name": "timeline",
+        "label": "Timeline",
+        "type": "select",
+        "required": true,
+        "options": [
+          "ASAP (within 2 weeks)",
+          "1-2 months",
+          "3-6 months",
+          "6+ months"
+        ]
+      },
+      {
+        "name": "message",
+        "label": "Project Details",
+        "type": "textarea",
+        "required": true,
+        "placeholder": "Tell us about your project, goals, and vision..."
+      }
+    ],
+    "responseTime": "24-48 hours",
+    "socialLinks": [
+      {
+        "platform": "Instagram",
+        "url": "https://instagram.com/varunchowdary_18",
+        "handle": "@varunchowdary_18"
+      }
+    ]
+  },
+  "navigation": {
+    "main": [
+      { "name": "Home", "href": "/" },
+      { "name": "Achievements", "href": "/achievements" },
+      { "name": "Collaborations", "href": "/collaborations" },
+      { "name": "Personal", "href": "/personal" },
+      { "name": "Promotions", "href": "/promotions" },
+      { "name": "Contact", "href": "/contact" }
+    ]
+  },
+  "footer": {
+    "quickLinks": [
+      { "name": "Media Kit", "href": "/media-kit.pdf" },
+      { "name": "Press", "href": "/achievements" },
+      { "name": "Partnerships", "href": "/collaborations" },
+      { "name": "Privacy Policy", "href": "/privacy" }
+    ],
+    "newsletter": {
+      "title": "Stay in the loop",
+      "description": "Get the latest fashion insights and collaboration opportunities delivered to your inbox.",
+      "placeholder": "Enter your email address"
+    }
+  }
+}
